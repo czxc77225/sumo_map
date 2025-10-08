@@ -1,0 +1,4 @@
+LuSTScenario/scenario/*.tripinfo.xml
+LuSTScenario/scenario/*.summary.xml
+LuSTScenario/scenario/*.log
+LuSTScenario/scenario/e1_*_output.xml

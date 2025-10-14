@@ -37,6 +37,13 @@ Author: Lara CODECA [codeca@gmail.com]
         <device.rerouting.pre-period value="300"/>
     </routing>
 
+    <!--
+    <additional>
+    <device.rerouting period="600" probability="0.08"
+                        adaptPenalties="true"  maa-traveltime="true"/>
+    </additional>
+    -->
+
     <report>
         <verbose value="true"/>
         <log value="dua.actuated.log"/>
